@@ -66,5 +66,9 @@ piano-stairs/
 
 ---
 
-## 👤 Author  
-Created by **Soheil Ahmadi**  
+## 👥 Authors
+
+Developed collaboratively by:
+
+- Soheil Ahmadi
+- Omid Menbari
