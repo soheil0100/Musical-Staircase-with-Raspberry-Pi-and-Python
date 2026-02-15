@@ -11,7 +11,7 @@ When a person steps on a stair, the corresponding sensor is triggered, and the R
 - **Speaker connected to Raspberry Pi**  
 - **5 physical stairs (real or simulated)**  
 - Jumper wires and breadboard for wiring  
-
+ 
 ---
 
 ## 🎶 How It Works  
