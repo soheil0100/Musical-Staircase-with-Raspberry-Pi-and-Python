@@ -1,5 +1,5 @@
 # 🎹 Piano Stairs with Raspberry Pi  
-
+ 
 This project is a **piano staircase** built using infrared obstacle sensors and a Raspberry Pi.  
 When a person steps on a stair, the corresponding sensor is triggered, and the Raspberry Pi plays the assigned musical note through a speaker.  
 
